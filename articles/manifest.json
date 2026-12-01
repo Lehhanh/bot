@@ -1973,11 +1973,11 @@
     "slug": "how-to-use-the-onedrive-app",
     "title": "How to Use the OneDrive App",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665253-How-to-Use-the-OneDrive-App",
-    "updated_at": "2026-10-16T16:30:48Z",
-    "hash": "80c4eab53f8d269526f92713745f3749",
+    "updated_at": "2026-11-30T20:52:59Z",
+    "hash": "0a4c37db1438c5930ea8fe757a647faf",
     "file": "articles/how-to-use-the-onedrive-app.md",
-    "openai_uploaded_hash": "80c4eab53f8d269526f92713745f3749",
-    "openai_file_id": "file-7fhdWNAS9feSkL44kEBaBt"
+    "openai_uploaded_hash": "0a4c37db1438c5930ea8fe757a647faf",
+    "openai_file_id": "file-HZFq1EV6ancTxYKD1u6xMK"
   },
   "4414355658899": {
     "slug": "how-to-use-microsoft-powerpoint-with-optisigns",
@@ -2003,11 +2003,11 @@
     "slug": "how-to-use-the-dropbox-app",
     "title": "How to Use the Dropbox App",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App",
-    "updated_at": "2026-10-16T16:32:20Z",
-    "hash": "e0e09b3e26230a4d7fbbd1fcd1452d12",
+    "updated_at": "2026-11-30T20:39:35Z",
+    "hash": "1d8128e1c28751591fcd6f9734c9ee2c",
     "file": "articles/how-to-use-the-dropbox-app.md",
-    "openai_uploaded_hash": "e0e09b3e26230a4d7fbbd1fcd1452d12",
-    "openai_file_id": "file-1vz8tVm8E8V1k84atg2gXq"
+    "openai_uploaded_hash": "1d8128e1c28751591fcd6f9734c9ee2c",
+    "openai_file_id": "file-JiLwFju9PJGYM6gQQkYghV"
   },
   "4408946045715": {
     "slug": "how-to-integrate-bonusly-digital-signage-with-optisigns",
@@ -2313,11 +2313,11 @@
     "slug": "how-to-display-datadog-dashboards-on-optisigns",
     "title": "How to Display Datadog Dashboards on OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-    "updated_at": "2026-10-16T19:51:56Z",
-    "hash": "d40dfdc862ceea13c954f0c8ebe9f191",
+    "updated_at": "2026-12-01T04:08:56Z",
+    "hash": "499e2483cf3a5dd5d5db4efbb3ed0a19",
     "file": "articles/how-to-display-datadog-dashboards-on-optisigns.md",
-    "openai_uploaded_hash": "d40dfdc862ceea13c954f0c8ebe9f191",
-    "openai_file_id": "file-GPE589PrxV2iURujaPMv4n"
+    "openai_uploaded_hash": "499e2483cf3a5dd5d5db4efbb3ed0a19",
+    "openai_file_id": "file-4DSMhEkCE42GzmtdRmKACT"
   },
   "360049518313": {
     "slug": "how-to-use-the-google-drive-app",
@@ -2838,5 +2838,25 @@
     "file": "articles/how-to-use-embed-app.md",
     "openai_uploaded_hash": "5a519eb2a27eb9c924a8bf3717869933",
     "openai_file_id": "file-8MPnhbpd47vts25rN7oSs6"
+  },
+  "58092679349907": {
+    "slug": "how-to-use-the-25live-app",
+    "title": "How to Use the 25Live App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
+    "updated_at": "2026-11-30T20:36:41Z",
+    "hash": "52a63713680811fd254ea986d8dd0967",
+    "file": "articles/how-to-use-the-25live-app.md",
+    "openai_uploaded_hash": "52a63713680811fd254ea986d8dd0967",
+    "openai_file_id": "file-FGsirF8QGNK5289Q1JTmJf"
+  },
+  "57946980891027": {
+    "slug": "optisigns-meeting-viewer-for-zoom",
+    "title": "OptiSigns Meeting Viewer for Zoom",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
+    "updated_at": "2026-11-30T17:51:01Z",
+    "hash": "fdfc3aed4b8b41e9d7815c0953e42c66",
+    "file": "articles/optisigns-meeting-viewer-for-zoom.md",
+    "openai_uploaded_hash": "fdfc3aed4b8b41e9d7815c0953e42c66",
+    "openai_file_id": "file-3kGmdgCneRfHz4iGEa9Wii"
   }
 }
