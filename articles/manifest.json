@@ -23,11 +23,11 @@
     "slug": "whitelist-optisigns-ip-addresses-ports",
     "title": "Whitelist OptiSigns IP Addresses & Ports",
     "url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-    "updated_at": "2026-10-30T16:09:57Z",
-    "hash": "ad4038b7799568fce60c688aa2d7443a",
+    "updated_at": "2026-12-03T18:04:36Z",
+    "hash": "9007147b48098970f3d99a4f52498d80",
     "file": "articles/whitelist-optisigns-ip-addresses-ports.md",
-    "openai_uploaded_hash": "ad4038b7799568fce60c688aa2d7443a",
-    "openai_file_id": "file-VddeGQzatwuVYeKq9eGqoF"
+    "openai_uploaded_hash": "9007147b48098970f3d99a4f52498d80",
+    "openai_file_id": "file-Q7RvAetxTxQZWvfTJ6ubAy"
   },
   "360056086653": {
     "slug": "how-to-change-time-zone-on-your-fire-stick-device",
@@ -343,11 +343,11 @@
     "slug": "how-to-create-use-playlists",
     "title": "How to Create & Use Playlists",
     "url": "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists",
-    "updated_at": "2026-11-25T20:16:44Z",
-    "hash": "e4f55d105b96ef49b41531fca6bab22b",
+    "updated_at": "2026-12-03T20:32:10Z",
+    "hash": "1db42b6507e51ce2fb03c13114a1d62b",
     "file": "articles/how-to-create-use-playlists.md",
-    "openai_uploaded_hash": "e4f55d105b96ef49b41531fca6bab22b",
-    "openai_file_id": "file-BUwVzKwr2Mph2kG8ZknDP6"
+    "openai_uploaded_hash": "1db42b6507e51ce2fb03c13114a1d62b",
+    "openai_file_id": "file-77Sx1dd8eRVkBHFhe3M8Sw"
   },
   "15313086319763": {
     "slug": "how-to-design-kiosk-apps-using-kiosk-designer-pro",
@@ -513,11 +513,11 @@
     "slug": "how-to-contact-optisigns-support",
     "title": "How to Contact OptiSigns Support",
     "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-07-28T18:51:24Z",
-    "hash": "263e3fb56486501c284c109ebd5835de",
+    "updated_at": "2026-12-03T05:34:42Z",
+    "hash": "fd58a56ab6eeda210b99873f86d96313",
     "file": "articles/how-to-contact-optisigns-support.md",
-    "openai_uploaded_hash": "263e3fb56486501c284c109ebd5835de",
-    "openai_file_id": "file-XpZPaTQyEMUBhUQA2zjecX"
+    "openai_uploaded_hash": "fd58a56ab6eeda210b99873f86d96313",
+    "openai_file_id": "file-AovLwdggbFh8ziDjPhAVTt"
   },
   "4414539282067": {
     "slug": "displaying-sharepoint-sites-on-optisigns",
@@ -530,14 +530,14 @@
     "openai_file_id": "file-DVQXRTFCdYBebVjWwotrV9"
   },
   "360042736794": {
-    "slug": "how-to-set-an-asset-to-live-or-expire-at-specific-time",
-    "title": "How to set an asset to Live or Expire at specific time",
-    "url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-set-an-asset-to-Live-or-Expire-at-specific-time",
-    "updated_at": "2026-07-29T17:54:19Z",
-    "hash": "cdb3607c108a4eb921161aad5c6e623a",
-    "file": "articles/how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
-    "openai_uploaded_hash": "cdb3607c108a4eb921161aad5c6e623a",
-    "openai_file_id": "file-VabP67vqVnXxR8Xkcqqj53"
+    "slug": "how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time",
+    "title": "How to Set an Asset to Go Live or Expire at a Specific Time",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
+    "updated_at": "2026-12-02T23:02:29Z",
+    "hash": "48c32fe71efff3b1e5edd359374ef3e5",
+    "file": "articles/how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time.md",
+    "openai_uploaded_hash": "48c32fe71efff3b1e5edd359374ef3e5",
+    "openai_file_id": "file-Xr9zYZVuTPEW3LDKZNZx7F"
   },
   "360042143333": {
     "slug": "roku-release-notes-limitation",
@@ -551,13 +551,13 @@
   },
   "1500012522362": {
     "slug": "how-to-use-the-web-scripting-app",
-    "title": "How to use the Web Scripting App",
-    "url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App",
-    "updated_at": "2026-07-31T13:02:35Z",
-    "hash": "76f817abe06e0555193c52f7de15dd5b",
+    "title": "How to Use the Web Scripting App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App",
+    "updated_at": "2026-12-03T20:41:16Z",
+    "hash": "aa1316942d52c041e400e1f0e0663173",
     "file": "articles/how-to-use-the-web-scripting-app.md",
-    "openai_uploaded_hash": "76f817abe06e0555193c52f7de15dd5b",
-    "openai_file_id": "file-UPHCQ1j75A4PdtGKm3B9S9"
+    "openai_uploaded_hash": "aa1316942d52c041e400e1f0e0663173",
+    "openai_file_id": "file-7h1Dy1bhNn2eX4TNJda3P3"
   },
   "53952018650515": {
     "slug": "how-to-display-databricks-dashboards-on-optisigns",
@@ -733,11 +733,11 @@
     "slug": "optisigns-getting-started-guide",
     "title": "OptiSigns - Getting Started Guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
-    "updated_at": "2026-11-12T17:59:51Z",
-    "hash": "c176dc3e240c86419564911ccac421f0",
+    "updated_at": "2026-12-03T20:34:50Z",
+    "hash": "2375b0693780994210a3492fb54d6e69",
     "file": "articles/optisigns-getting-started-guide.md",
-    "openai_uploaded_hash": "c176dc3e240c86419564911ccac421f0",
-    "openai_file_id": "file-QapC7mGowSuQndEwRTLxfQ"
+    "openai_uploaded_hash": "2375b0693780994210a3492fb54d6e69",
+    "openai_file_id": "file-VZ5Ft4rwidsct52rFxStTE"
   },
   "360056087613": {
     "slug": "how-to-clear-cache-on-your-fire-stick-device",
@@ -1623,11 +1623,11 @@
     "slug": "how-to-use-streaming-app-with-optisigns",
     "title": "How to use Streaming App with OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns",
-    "updated_at": "2026-09-14T16:05:11Z",
-    "hash": "94e3fe11fc5a61d9f5653831409847f0",
+    "updated_at": "2026-12-03T20:24:52Z",
+    "hash": "0208cdff683dbc1f7648609dcbc796a5",
     "file": "articles/how-to-use-streaming-app-with-optisigns.md",
-    "openai_uploaded_hash": "94e3fe11fc5a61d9f5653831409847f0",
-    "openai_file_id": "file-1AsCHAa5FcacoLYYMvo7ms"
+    "openai_uploaded_hash": "0208cdff683dbc1f7648609dcbc796a5",
+    "openai_file_id": "file-9PXQh1hjLX8LzkihAs5DWk"
   },
   "28295074995859": {
     "slug": "how-to-manage-and-edit-your-playlist-settings",
@@ -2858,5 +2858,15 @@
     "file": "articles/optisigns-meeting-viewer-for-zoom.md",
     "openai_uploaded_hash": "fdfc3aed4b8b41e9d7815c0953e42c66",
     "openai_file_id": "file-3kGmdgCneRfHz4iGEa9Wii"
+  },
+  "360016981853": {
+    "slug": "creating-and-using-schedules-with-optisigns",
+    "title": "Creating and Using Schedules with OptiSigns",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
+    "updated_at": "2026-12-03T21:04:31Z",
+    "hash": "b730fcdb86a251357436d5499c837e84",
+    "file": "articles/creating-and-using-schedules-with-optisigns.md",
+    "openai_uploaded_hash": "b730fcdb86a251357436d5499c837e84",
+    "openai_file_id": "file-Dm1KjDgbuf8i8iqvHTWrrA"
   }
 }
