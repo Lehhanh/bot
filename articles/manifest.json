@@ -13,11 +13,11 @@
     "slug": "how-to-create-and-use-the-split-screen-app",
     "title": "How to Create and Use the Split Screen App",
     "url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
-    "updated_at": "2026-12-04T20:39:54Z",
-    "hash": "27cba298e233cb1967c86b25ff479bb2",
+    "updated_at": "2026-12-10T22:25:30Z",
+    "hash": "79b0bed4432742044a811083cac94e7b",
     "file": "articles/how-to-create-and-use-the-split-screen-app.md",
-    "openai_uploaded_hash": "27cba298e233cb1967c86b25ff479bb2",
-    "openai_file_id": "file-7h7ijFc591RMzA8meyFyAe"
+    "openai_uploaded_hash": "79b0bed4432742044a811083cac94e7b",
+    "openai_file_id": "file-6f16MUACSz8SVKJueUh58W"
   },
   "360047275934": {
     "slug": "whitelist-optisigns-ip-addresses-ports",
@@ -811,13 +811,13 @@
   },
   "360048914673": {
     "slug": "edit-screen-what-does-each-option-do",
-    "title": "Edit Screen: What does each option do?",
-    "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do",
-    "updated_at": "2026-12-04T20:39:58Z",
-    "hash": "30f03c45a01d0c62a29f5dce15c9631d",
+    "title": "Edit Screen: What Does Each Option Do?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
+    "updated_at": "2026-12-10T21:10:18Z",
+    "hash": "fd1e3a3f1f9d8879b9a627d3856c6342",
     "file": "articles/edit-screen-what-does-each-option-do.md",
-    "openai_uploaded_hash": "30f03c45a01d0c62a29f5dce15c9631d",
-    "openai_file_id": "file-Mf8531FgjEAJ6fb9jL58eV"
+    "openai_uploaded_hash": "fd1e3a3f1f9d8879b9a627d3856c6342",
+    "openai_file_id": "file-3JKQXgupzmZ6CqmD2Tubru"
   },
   "12498801963027": {
     "slug": "show-offline-indicator-feature",
@@ -1383,11 +1383,11 @@
     "slug": "what-happen-if-internet-connection-is-lost",
     "title": "What happen if internet connection is lost?",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost",
-    "updated_at": "2026-09-10T15:27:50Z",
-    "hash": "8979fdadb54c38276a3b15ca31c35753",
+    "updated_at": "2026-12-10T14:31:15Z",
+    "hash": "1a93a69d2b3db345085ede89d0f9ea73",
     "file": "articles/what-happen-if-internet-connection-is-lost.md",
-    "openai_uploaded_hash": "8979fdadb54c38276a3b15ca31c35753",
-    "openai_file_id": "file-2BXLSXcxBGz4aAHYiGfxAw"
+    "openai_uploaded_hash": "1a93a69d2b3db345085ede89d0f9ea73",
+    "openai_file_id": "file-3YiFYsKg4LneicfDVWRBMw"
   },
   "33468569218067": {
     "slug": "how-to-display-dynamic-event-schedules-using-optisync",
@@ -2958,5 +2958,35 @@
     "file": "articles/how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md",
     "openai_uploaded_hash": "49779b2139560fe57ed8e86f601917a0",
     "openai_file_id": "file-99X3vYQkFDw8xRHJsYfmtY"
+  },
+  "1500002383502": {
+    "slug": "how-to-install-optisigns-as-screensaver-on-roku",
+    "title": "How to install OptiSigns as Screensaver on Roku",
+    "url": "https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku",
+    "updated_at": "2026-12-10T17:19:36Z",
+    "hash": "54542acd79bbc48570518f2ed56f4367",
+    "file": "articles/how-to-install-optisigns-as-screensaver-on-roku.md",
+    "openai_uploaded_hash": "54542acd79bbc48570518f2ed56f4367",
+    "openai_file_id": "file-6ckGbYs15G7raaovUZ2dL5"
+  },
+  "360016484473": {
+    "slug": "why-does-my-screen-show-as-offline-on-the-web-portal",
+    "title": "Why Does My Screen Show as \"Offline\" on the Web Portal?",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
+    "updated_at": "2026-12-10T16:56:50Z",
+    "hash": "7338e904b1741da4c1ed166f73ae8cca",
+    "file": "articles/why-does-my-screen-show-as-offline-on-the-web-portal.md",
+    "openai_uploaded_hash": "7338e904b1741da4c1ed166f73ae8cca",
+    "openai_file_id": "file-LY4Uso9TQLjmtgzpMqU7md"
+  },
+  "28421615261971": {
+    "slug": "roku-troubleshooting-guide",
+    "title": "Roku Troubleshooting guide",
+    "url": "https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide",
+    "updated_at": "2026-12-10T16:36:12Z",
+    "hash": "09e4490c02239a6469275065fc3f0946",
+    "file": "articles/roku-troubleshooting-guide.md",
+    "openai_uploaded_hash": "09e4490c02239a6469275065fc3f0946",
+    "openai_file_id": "file-XP33gPsAersmgMyNLHCRKD"
   }
 }
