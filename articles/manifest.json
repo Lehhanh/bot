@@ -833,11 +833,11 @@
     "slug": "list-of-supported-cities-for-weather-wall-city-themes",
     "title": "List of Supported Cities for Weather Wall City Themes",
     "url": "https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes",
-    "updated_at": "2026-09-03T16:49:43Z",
-    "hash": "e001af4fe4e64169953a9825725297f4",
+    "updated_at": "2026-12-11T17:03:14Z",
+    "hash": "284b9a256633d8efb3b11bbf03e14398",
     "file": "articles/list-of-supported-cities-for-weather-wall-city-themes.md",
-    "openai_uploaded_hash": "e001af4fe4e64169953a9825725297f4",
-    "openai_file_id": "file-4feyLMa8N15DRXGvpA9cpq"
+    "openai_uploaded_hash": "284b9a256633d8efb3b11bbf03e14398",
+    "openai_file_id": "file-LwKqUPGbMkKUZuJLnYRDJD"
   },
   "33940834613139": {
     "slug": "what-do-i-get-with-an-optisigns-free-plan",
@@ -2988,5 +2988,15 @@
     "file": "articles/roku-troubleshooting-guide.md",
     "openai_uploaded_hash": "09e4490c02239a6469275065fc3f0946",
     "openai_file_id": "file-XP33gPsAersmgMyNLHCRKD"
+  },
+  "11784310183571": {
+    "slug": "how-to-use-the-waitwhile-app",
+    "title": "How to Use the Waitwhile App",
+    "url": "https://support.optisigns.com/hc/en-us/articles/11784310183571-How-to-Use-the-Waitwhile-App",
+    "updated_at": "2026-12-11T19:12:40Z",
+    "hash": "05fb12099dc2033afe28d2ae94972825",
+    "file": "articles/how-to-use-the-waitwhile-app.md",
+    "openai_uploaded_hash": "05fb12099dc2033afe28d2ae94972825",
+    "openai_file_id": "file-GjCmDFETdn6P7cGGDkQ1Mq"
   }
 }
