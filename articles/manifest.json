@@ -23,11 +23,11 @@
     "slug": "whitelist-optisigns-ip-addresses-ports",
     "title": "Whitelist OptiSigns IP Addresses & Ports",
     "url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-    "updated_at": "2026-12-03T18:04:36Z",
-    "hash": "9007147b48098970f3d99a4f52498d80",
+    "updated_at": "2026-12-15T03:06:34Z",
+    "hash": "b7a3e4e09859934bc75514cd734c7272",
     "file": "articles/whitelist-optisigns-ip-addresses-ports.md",
-    "openai_uploaded_hash": "9007147b48098970f3d99a4f52498d80",
-    "openai_file_id": "file-Q7RvAetxTxQZWvfTJ6ubAy"
+    "openai_uploaded_hash": "b7a3e4e09859934bc75514cd734c7272",
+    "openai_file_id": "file-PLwhUcLgFna6kkRTZrH6oq"
   },
   "360056086653": {
     "slug": "how-to-change-time-zone-on-your-fire-stick-device",
@@ -663,11 +663,11 @@
     "slug": "how-to-integrate-api-and-publish-api-data-via-optisync",
     "title": "How to Integrate API and Publish API Data via OptiSync",
     "url": "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
-    "updated_at": "2026-12-04T20:39:37Z",
-    "hash": "01d3da3aab1f53f921aa88d4b14cc95e",
+    "updated_at": "2026-12-15T15:54:47Z",
+    "hash": "e7bf6ac1051ac1a5e0a74ae281894ccb",
     "file": "articles/how-to-integrate-api-and-publish-api-data-via-optisync.md",
-    "openai_uploaded_hash": "01d3da3aab1f53f921aa88d4b14cc95e",
-    "openai_file_id": "file-7HUn89C4b7qTun8zHirgAX"
+    "openai_uploaded_hash": "e7bf6ac1051ac1a5e0a74ae281894ccb",
+    "openai_file_id": "file-FqsRfoSKG71qkxNq8Ugqw8"
   },
   "44669013147923": {
     "slug": "kiosk32",
@@ -1273,11 +1273,11 @@
     "slug": "how-to-use-rss-feeds-with-optisigns",
     "title": "How to Use RSS feeds with OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/360037965133-How-to-Use-RSS-feeds-with-OptiSigns",
-    "updated_at": "2026-11-25T18:09:34Z",
-    "hash": "040446530d33ac556ca2765964fd2334",
+    "updated_at": "2026-12-15T15:54:46Z",
+    "hash": "ac1dedc1eacbac34abd2ccb536874e7d",
     "file": "articles/how-to-use-rss-feeds-with-optisigns.md",
-    "openai_uploaded_hash": "040446530d33ac556ca2765964fd2334",
-    "openai_file_id": "file-GnAhcZJGM3xYZUt1YmzHVv"
+    "openai_uploaded_hash": "ac1dedc1eacbac34abd2ccb536874e7d",
+    "openai_file_id": "file-7P73nB72Vw8KtHsE46K1xD"
   },
   "1500006056101": {
     "slug": "multi-select-assets-in-files-assets-view",
@@ -2983,11 +2983,11 @@
     "slug": "roku-troubleshooting-guide",
     "title": "Roku Troubleshooting guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide",
-    "updated_at": "2026-12-10T16:36:12Z",
-    "hash": "09e4490c02239a6469275065fc3f0946",
+    "updated_at": "2026-12-14T18:23:22Z",
+    "hash": "f17765377165ef0112c6f6c9a66de7c5",
     "file": "articles/roku-troubleshooting-guide.md",
-    "openai_uploaded_hash": "09e4490c02239a6469275065fc3f0946",
-    "openai_file_id": "file-XP33gPsAersmgMyNLHCRKD"
+    "openai_uploaded_hash": "f17765377165ef0112c6f6c9a66de7c5",
+    "openai_file_id": "file-LLoG8zcZd38n6raFPCT5w4"
   },
   "11784310183571": {
     "slug": "how-to-use-the-waitwhile-app",
