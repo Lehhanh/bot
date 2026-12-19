@@ -2203,11 +2203,11 @@
     "slug": "how-to-use-the-twitch-app",
     "title": "How to Use the Twitch App",
     "url": "https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App",
-    "updated_at": "2026-10-13T17:00:14Z",
-    "hash": "72d2b5b4d44cc9989095b6ae1741a837",
+    "updated_at": "2026-12-18T19:35:06Z",
+    "hash": "c8406f247aa0fd6431f62a9ddd5c34cd",
     "file": "articles/how-to-use-the-twitch-app.md",
-    "openai_uploaded_hash": "72d2b5b4d44cc9989095b6ae1741a837",
-    "openai_file_id": "file-MVjNMLvapDdP7ydKx18NZY"
+    "openai_uploaded_hash": "c8406f247aa0fd6431f62a9ddd5c34cd",
+    "openai_file_id": "file-YZRfG2wbYirVtfaikKMG7R"
   },
   "1500002233221": {
     "slug": "how-to-use-the-asana-app",
@@ -3178,5 +3178,15 @@
     "file": "articles/how-to-link-instagram-business-or-creator-account-to-facebook-account.md",
     "openai_uploaded_hash": "74bb3368a328c11edd3155f24838a7a7",
     "openai_file_id": "file-Qatj3PR1E81uC1ALZKtRgA"
+  },
+  "360046356113": {
+    "slug": "advanced-security-managing-user-roles",
+    "title": "Advanced Security: Managing User Roles",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
+    "updated_at": "2026-12-18T17:07:20Z",
+    "hash": "af42010f5a69386df0c1f28c83fe0752",
+    "file": "articles/advanced-security-managing-user-roles.md",
+    "openai_uploaded_hash": "af42010f5a69386df0c1f28c83fe0752",
+    "openai_file_id": "file-8DoAwaGZPCJXay2UHaKnBS"
   }
 }
