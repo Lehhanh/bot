@@ -383,11 +383,11 @@
     "slug": "device-management-and-mass-provisioning",
     "title": "Device Management and Mass Provisioning",
     "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
-    "updated_at": "2026-10-15T16:10:20Z",
-    "hash": "1d7bc636be7095c69a2b50c11871bb22",
+    "updated_at": "2026-12-28T22:04:49Z",
+    "hash": "94ec9d7c4ea8f8f5901ad07a8f1d4626",
     "file": "articles/device-management-and-mass-provisioning.md",
-    "openai_uploaded_hash": "1d7bc636be7095c69a2b50c11871bb22",
-    "openai_file_id": "file-Q9nr55xko9uuj3CNhuKGJt"
+    "openai_uploaded_hash": "94ec9d7c4ea8f8f5901ad07a8f1d4626",
+    "openai_file_id": "file-WbDyEkZxfLn6dvT7M9RvGT"
   },
   "52069065128723": {
     "slug": "connect-zoom-rooms-to-optisigns-digital-signage",
@@ -463,11 +463,11 @@
     "slug": "working-with-teams-and-security-levels",
     "title": "Working with Teams and Security Levels",
     "url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
-    "updated_at": "2026-07-23T23:32:27Z",
-    "hash": "13d529d6add7d2513c535b1d099056cd",
+    "updated_at": "2026-12-28T16:27:26Z",
+    "hash": "85d201c324f81a182b8db29650be04df",
     "file": "articles/working-with-teams-and-security-levels.md",
-    "openai_uploaded_hash": "13d529d6add7d2513c535b1d099056cd",
-    "openai_file_id": "file-KpK4UUTnB2s2iZh8vTNAYU"
+    "openai_uploaded_hash": "85d201c324f81a182b8db29650be04df",
+    "openai_file_id": "file-6a4DiH254KvPn1aP43n2Px"
   },
   "360037463934": {
     "slug": "how-to-use-the-google-reviews-app",
@@ -513,11 +513,11 @@
     "slug": "how-to-contact-optisigns-support",
     "title": "How to Contact OptiSigns Support",
     "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-12-03T05:34:42Z",
-    "hash": "fd58a56ab6eeda210b99873f86d96313",
+    "updated_at": "2026-12-28T17:11:07Z",
+    "hash": "53263b30d49d0fbd24a0d1413e573401",
     "file": "articles/how-to-contact-optisigns-support.md",
-    "openai_uploaded_hash": "fd58a56ab6eeda210b99873f86d96313",
-    "openai_file_id": "file-AovLwdggbFh8ziDjPhAVTt"
+    "openai_uploaded_hash": "53263b30d49d0fbd24a0d1413e573401",
+    "openai_file_id": "file-A5C5cxjaw2CcJYG3JBBcV1"
   },
   "4414539282067": {
     "slug": "displaying-sharepoint-sites-on-optisigns",
@@ -643,11 +643,11 @@
     "slug": "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns",
     "title": "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
-    "updated_at": "2026-11-25T18:09:41Z",
-    "hash": "6c0a2cf117080e9b47221da535f2ae88",
+    "updated_at": "2026-12-28T18:19:51Z",
+    "hash": "6153ebce002aaf932db6b7838f280a82",
     "file": "articles/how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md",
-    "openai_uploaded_hash": "6c0a2cf117080e9b47221da535f2ae88",
-    "openai_file_id": "file-5kt1BURKdMniBJcj3pfU94"
+    "openai_uploaded_hash": "6153ebce002aaf932db6b7838f280a82",
+    "openai_file_id": "file-Ny71Fg3MpGFVZhA5UXV5zj"
   },
   "360042950593": {
     "slug": "how-to-use-the-simple-clock-app",
@@ -733,11 +733,11 @@
     "slug": "optisigns-getting-started-guide",
     "title": "OptiSigns - Getting Started Guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
-    "updated_at": "2026-12-03T20:34:50Z",
-    "hash": "2375b0693780994210a3492fb54d6e69",
+    "updated_at": "2026-12-28T17:02:22Z",
+    "hash": "2182bca2eb40c68d2cc0bfee949d5522",
     "file": "articles/optisigns-getting-started-guide.md",
-    "openai_uploaded_hash": "2375b0693780994210a3492fb54d6e69",
-    "openai_file_id": "file-VZ5Ft4rwidsct52rFxStTE"
+    "openai_uploaded_hash": "2182bca2eb40c68d2cc0bfee949d5522",
+    "openai_file_id": "file-TZnZxQdHmrv5pAKN14GxvK"
   },
   "360056087613": {
     "slug": "how-to-clear-cache-on-your-fire-stick-device",
@@ -843,11 +843,11 @@
     "slug": "what-do-i-get-with-an-optisigns-free-plan",
     "title": "What Do I Get With an OptiSigns Free Plan?",
     "url": "https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
-    "updated_at": "2026-11-19T20:21:36Z",
-    "hash": "aa8984452523493350625b988f227a90",
+    "updated_at": "2026-12-28T17:46:44Z",
+    "hash": "78a65e75e3ac392a00e4a2b8a2cef181",
     "file": "articles/what-do-i-get-with-an-optisigns-free-plan.md",
-    "openai_uploaded_hash": "aa8984452523493350625b988f227a90",
-    "openai_file_id": "file-KDsEmXffUdQ7kzfVVUmjo4"
+    "openai_uploaded_hash": "78a65e75e3ac392a00e4a2b8a2cef181",
+    "openai_file_id": "file-V1ZSv9rnhP2FShzBbuDpu8"
   },
   "9169378546195": {
     "slug": "data-residency-and-optisigns",
@@ -913,11 +913,11 @@
     "slug": "how-to-change-account-owners",
     "title": "How to Change Account Owners",
     "url": "https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners",
-    "updated_at": "2026-09-07T10:13:21Z",
-    "hash": "85cf4344ce84ae0e85c3c2d7c4fe696c",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "hash": "5a8d1721825b29a8986d8bb6cafefa13",
     "file": "articles/how-to-change-account-owners.md",
-    "openai_uploaded_hash": "85cf4344ce84ae0e85c3c2d7c4fe696c",
-    "openai_file_id": "file-9E5RcQYM1GbewDB9GfyB7i"
+    "openai_uploaded_hash": "5a8d1721825b29a8986d8bb6cafefa13",
+    "openai_file_id": "file-YEthHtQefWbiMhAv49XdfH"
   },
   "4417940565139": {
     "slug": "how-to-display-microsoft-teams-chat-on-optisigns",
@@ -1103,11 +1103,11 @@
     "slug": "generate-manage-an-optisigns-api-key",
     "title": "Generate & Manage an OptiSigns API Key",
     "url": "https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key",
-    "updated_at": "2026-09-09T21:49:12Z",
-    "hash": "ea003ceb7617c9f1fb256083ffd4ef98",
+    "updated_at": "2026-12-28T19:53:42Z",
+    "hash": "33ab5debaee779e848f44a9c1ea77b46",
     "file": "articles/generate-manage-an-optisigns-api-key.md",
-    "openai_uploaded_hash": "ea003ceb7617c9f1fb256083ffd4ef98",
-    "openai_file_id": "file-NdwnbBnPg4QreTM9ThUh7Y"
+    "openai_uploaded_hash": "33ab5debaee779e848f44a9c1ea77b46",
+    "openai_file_id": "file-QHRrjkJMyfXL9vvG3DxkKh"
   },
   "360044613874": {
     "slug": "how-to-use-the-guardian-news-app",
@@ -1403,11 +1403,11 @@
     "slug": "get-started-with-optisigns-api",
     "title": "Get Started with OptiSigns API",
     "url": "https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started-with-OptiSigns-API",
-    "updated_at": "2026-09-10T12:22:43Z",
-    "hash": "2a9f987c624c17bbccbd96162b246a4a",
+    "updated_at": "2026-12-28T19:53:43Z",
+    "hash": "bccffc32512e9328c64e73ca5764be1a",
     "file": "articles/get-started-with-optisigns-api.md",
-    "openai_uploaded_hash": "2a9f987c624c17bbccbd96162b246a4a",
-    "openai_file_id": "file-CbSruZSLro6tAaza6VDD2m"
+    "openai_uploaded_hash": "bccffc32512e9328c64e73ca5764be1a",
+    "openai_file_id": "file-DYbrVBSUqgWRQm4WEYX2Vz"
   },
   "42830652820115": {
     "slug": "your-templates",
@@ -1793,11 +1793,11 @@
     "slug": "optisigns-pro-player-advanced-features",
     "title": "OptiSigns Pro Player Advanced Features",
     "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
-    "updated_at": "2026-12-07T21:32:17Z",
-    "hash": "89d79dfc690f5d032c967464b482774d",
+    "updated_at": "2026-12-28T22:09:03Z",
+    "hash": "aefafcddb6e02260acbad1f2a5caccbd",
     "file": "articles/optisigns-pro-player-advanced-features.md",
-    "openai_uploaded_hash": "89d79dfc690f5d032c967464b482774d",
-    "openai_file_id": "file-BEhPPiVYkvmG1hfsyVqHVy"
+    "openai_uploaded_hash": "aefafcddb6e02260acbad1f2a5caccbd",
+    "openai_file_id": "file-EKAkAFeRQDLP2hVkwFfzFS"
   },
   "55669121864979": {
     "slug": "using-the-flight-schedule-app",
@@ -1813,11 +1813,11 @@
     "slug": "how-to-display-grafana-dashboards-on-optisigns",
     "title": "How to Display Grafana Dashboards on OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
-    "updated_at": "2026-10-08T16:32:47Z",
-    "hash": "97869123de0a79f50d4c4db3cdfb88c7",
+    "updated_at": "2026-12-28T18:19:10Z",
+    "hash": "792e83b1309cc73dddb5b68574d6819c",
     "file": "articles/how-to-display-grafana-dashboards-on-optisigns.md",
-    "openai_uploaded_hash": "97869123de0a79f50d4c4db3cdfb88c7",
-    "openai_file_id": "file-X5tcZs59LcTJE8SfwKWsiu"
+    "openai_uploaded_hash": "792e83b1309cc73dddb5b68574d6819c",
+    "openai_file_id": "file-LfUpMv5SD3vzvKCJjY26Kg"
   },
   "360048660813": {
     "slug": "how-to-use-facebook-live-stream-app",
@@ -1873,11 +1873,11 @@
     "slug": "advanced-enforce-sso-login-for-your-account",
     "title": "Advanced: Enforce SSO login for your account",
     "url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
-    "updated_at": "2026-11-25T20:20:52Z",
-    "hash": "c5d344ab67a28de2b382fdb41bef8857",
+    "updated_at": "2026-12-28T17:02:24Z",
+    "hash": "ad2fe04d89cef88c7cf9a580acfb2746",
     "file": "articles/advanced-enforce-sso-login-for-your-account.md",
-    "openai_uploaded_hash": "c5d344ab67a28de2b382fdb41bef8857",
-    "openai_file_id": "file-8KoAezhw8eWB4xQydVfYTa"
+    "openai_uploaded_hash": "ad2fe04d89cef88c7cf9a580acfb2746",
+    "openai_file_id": "file-N1oMp7Yc2awrLSwhnXoR9k"
   },
   "32860569148819": {
     "slug": "how-to-set-up-a-power-bi-service-principal-for-use-in-optisigns",
@@ -2313,11 +2313,11 @@
     "slug": "how-to-display-datadog-dashboards-on-optisigns",
     "title": "How to Display Datadog Dashboards on OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-    "updated_at": "2026-12-01T04:08:56Z",
-    "hash": "499e2483cf3a5dd5d5db4efbb3ed0a19",
+    "updated_at": "2026-12-28T18:18:48Z",
+    "hash": "bd18561d9a0465f0b9b5304cf828f4a2",
     "file": "articles/how-to-display-datadog-dashboards-on-optisigns.md",
-    "openai_uploaded_hash": "499e2483cf3a5dd5d5db4efbb3ed0a19",
-    "openai_file_id": "file-4DSMhEkCE42GzmtdRmKACT"
+    "openai_uploaded_hash": "bd18561d9a0465f0b9b5304cf828f4a2",
+    "openai_file_id": "file-5Vbci3hhUhaLZnFsY2iXyj"
   },
   "360049518313": {
     "slug": "how-to-use-the-google-drive-app",
@@ -2563,21 +2563,21 @@
     "slug": "set-up-add-or-unpair-a-screen",
     "title": "Set Up, Add, or Unpair a Screen",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen",
-    "updated_at": "2026-11-04T18:12:14Z",
-    "hash": "106c1851fbfb9890094a9727ba297201",
+    "updated_at": "2026-12-28T17:46:46Z",
+    "hash": "aadadfc7c69ac96e2fb4cc53dd730dad",
     "file": "articles/set-up-add-or-unpair-a-screen.md",
-    "openai_uploaded_hash": "106c1851fbfb9890094a9727ba297201",
-    "openai_file_id": "file-9HJRNtWwUJbEwkJjzo1K9L"
+    "openai_uploaded_hash": "aadadfc7c69ac96e2fb4cc53dd730dad",
+    "openai_file_id": "file-CPXdTazzYALwdAra2fForR"
   },
   "360055486554": {
     "slug": "remotely-control-and-command-optisigns-devices",
     "title": "Remotely Control and Command OptiSigns Devices",
     "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-    "updated_at": "2026-12-07T21:34:27Z",
-    "hash": "fdfb1c64ca8a1c9ab2e55d5ae3fb8448",
+    "updated_at": "2026-12-28T22:09:04Z",
+    "hash": "4d74fbf41aac15708c3841a453dfaec6",
     "file": "articles/remotely-control-and-command-optisigns-devices.md",
-    "openai_uploaded_hash": "fdfb1c64ca8a1c9ab2e55d5ae3fb8448",
-    "openai_file_id": "file-KDL7jvzxeVijjjZ7s5GjBN"
+    "openai_uploaded_hash": "4d74fbf41aac15708c3841a453dfaec6",
+    "openai_file_id": "file-7vQ4BuMG1GpkuDT95pCgfK"
   },
   "8098889840531": {
     "slug": "how-to-use-rtsp-streams-on-optisigns-devices",
@@ -2883,21 +2883,21 @@
     "slug": "optisigns-pro-promax-player-troubleshooting-guide",
     "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide",
     "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-    "updated_at": "2026-12-04T20:40:15Z",
-    "hash": "743f717e7ce3d753b6dd245270541594",
+    "updated_at": "2026-12-28T22:09:49Z",
+    "hash": "1e32800ed295ffe48607c8cfcd0300e8",
     "file": "articles/optisigns-pro-promax-player-troubleshooting-guide.md",
-    "openai_uploaded_hash": "743f717e7ce3d753b6dd245270541594",
-    "openai_file_id": "file-AnDyqAHUEtTPPXohHpiRT3"
+    "openai_uploaded_hash": "1e32800ed295ffe48607c8cfcd0300e8",
+    "openai_file_id": "file-AQ3P9MZMFNy63LRRmJ7xoH"
   },
   "38062664690195": {
     "slug": "tagging-in-optisigns",
     "title": "Tagging in OptiSigns",
     "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
-    "updated_at": "2026-12-04T20:40:10Z",
-    "hash": "80154b144b551ba489982aab021c030e",
+    "updated_at": "2026-12-28T22:09:04Z",
+    "hash": "7105da4960508ae6a734992c71cea357",
     "file": "articles/tagging-in-optisigns.md",
-    "openai_uploaded_hash": "80154b144b551ba489982aab021c030e",
-    "openai_file_id": "file-JAT5UcfS8PopP2X9o4witL"
+    "openai_uploaded_hash": "7105da4960508ae6a734992c71cea357",
+    "openai_file_id": "file-XJakgpcs36JJenSoUGyquS"
   },
   "360058936513": {
     "slug": "advanced-proof-of-play-or-playback-report",
@@ -3093,11 +3093,11 @@
     "slug": "multi-users-invite-your-team-members-to-your-account",
     "title": "Multi-users: Invite your team members to your account",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
-    "updated_at": "2026-12-17T20:43:49Z",
-    "hash": "22d0bbd3fecdf900aacf04c0c34286ad",
+    "updated_at": "2026-12-28T17:03:02Z",
+    "hash": "609ab9b9b7938f56b9a71bac5f2eedb4",
     "file": "articles/multi-users-invite-your-team-members-to-your-account.md",
-    "openai_uploaded_hash": "22d0bbd3fecdf900aacf04c0c34286ad",
-    "openai_file_id": "file-REwUG4bS8AffU19vfehNcq"
+    "openai_uploaded_hash": "609ab9b9b7938f56b9a71bac5f2eedb4",
+    "openai_file_id": "file-T5R6mtGCvDp9aknMZaajPx"
   },
   "29232460955539": {
     "slug": "how-to-create-an-attract-screen-for-your-kiosk",
@@ -3183,10 +3183,70 @@
     "slug": "advanced-security-managing-user-roles",
     "title": "Advanced Security: Managing User Roles",
     "url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
-    "updated_at": "2026-12-18T17:07:20Z",
-    "hash": "af42010f5a69386df0c1f28c83fe0752",
+    "updated_at": "2026-12-28T17:02:25Z",
+    "hash": "640901708318e6fda01125302f696534",
     "file": "articles/advanced-security-managing-user-roles.md",
-    "openai_uploaded_hash": "af42010f5a69386df0c1f28c83fe0752",
-    "openai_file_id": "file-8DoAwaGZPCJXay2UHaKnBS"
+    "openai_uploaded_hash": "640901708318e6fda01125302f696534",
+    "openai_file_id": "file-RUbC2Kgw2hqAGXe7Gnocqg"
+  },
+  "360056090593": {
+    "slug": "optisigns-side-menu-options",
+    "title": "OptiSigns Side Menu Options",
+    "url": "https://support.optisigns.com/hc/en-us/articles/360056090593-OptiSigns-Side-Menu-Options",
+    "updated_at": "2026-12-28T22:09:03Z",
+    "hash": "cbdb487d40b52e96dec1b9136c84c19f",
+    "file": "articles/optisigns-side-menu-options.md",
+    "openai_uploaded_hash": "cbdb487d40b52e96dec1b9136c84c19f",
+    "openai_file_id": "file-37pr1cjgHVwTpVNannm8aZ"
+  },
+  "59043702015891": {
+    "slug": "get-a-new-pairing-code-for-your-screen",
+    "title": "Get a New Pairing Code for Your Screen",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "hash": "42b4cc9d88ccf3b0b62324da72018afb",
+    "file": "articles/get-a-new-pairing-code-for-your-screen.md",
+    "openai_uploaded_hash": "42b4cc9d88ccf3b0b62324da72018afb",
+    "openai_file_id": "file-3LhdjaUqEV3ePgYrheGWCy"
+  },
+  "59043718910611": {
+    "slug": "mute-a-screen-or-change-its-volume",
+    "title": "Mute a Screen or Change Its Volume",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "hash": "9e08438a6037a2d94180ca7074007541",
+    "file": "articles/mute-a-screen-or-change-its-volume.md",
+    "openai_uploaded_hash": "9e08438a6037a2d94180ca7074007541",
+    "openai_file_id": "file-4FhEULCGYwniwgdRi4oFvX"
+  },
+  "59043693139603": {
+    "slug": "optisigns-plans-and-pricing",
+    "title": "OptiSigns Plans and Pricing",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "hash": "0b5db28844a26a76f7acfe0b7897ce17",
+    "file": "articles/optisigns-plans-and-pricing.md",
+    "openai_uploaded_hash": "0b5db28844a26a76f7acfe0b7897ce17",
+    "openai_file_id": "file-KykVdZF75XY1rxA847i8zM"
+  },
+  "59039625496211": {
+    "slug": "forgot-your-password-or-didn-t-get-the-reset-email",
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "hash": "d4e6e6ea88955d6fc9215fd52dbbdff3",
+    "file": "articles/forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "openai_uploaded_hash": "d4e6e6ea88955d6fc9215fd52dbbdff3",
+    "openai_file_id": "file-H2UBCT2hnaaeebHixjXipH"
+  },
+  "27458261258387": {
+    "slug": "move-screens-or-devices-from-one-account-to-another",
+    "title": "Move Screens or Devices from One Account to Another",
+    "url": "https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another",
+    "updated_at": "2026-12-28T17:09:47Z",
+    "hash": "9f54b8f1d2cd32a956b0abea7a4a151b",
+    "file": "articles/move-screens-or-devices-from-one-account-to-another.md",
+    "openai_uploaded_hash": "9f54b8f1d2cd32a956b0abea7a4a151b",
+    "openai_file_id": "file-ExRhfbo6W7Wya8UqMZpFQo"
   }
 }
