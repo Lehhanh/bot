@@ -2653,11 +2653,11 @@
     "slug": "how-to-upload-manage-your-files-assets",
     "title": "How to Upload & Manage Your Files/ Assets",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016247974-How-to-Upload-Manage-Your-Files-Assets",
-    "updated_at": "2026-11-12T09:09:16Z",
-    "hash": "dd64edd67f73446b770a462f4233b87f",
+    "updated_at": "2026-12-30T21:21:37Z",
+    "hash": "cde930c920776400131b9e02a1c85fd0",
     "file": "articles/how-to-upload-manage-your-files-assets.md",
-    "openai_uploaded_hash": "dd64edd67f73446b770a462f4233b87f",
-    "openai_file_id": "file-FcPHUw61DC6izRXhnFWSsg"
+    "openai_uploaded_hash": "cde930c920776400131b9e02a1c85fd0",
+    "openai_file_id": "file-Fxv1kH1UgZu5jYYW1u2Yur"
   },
   "17639078588691": {
     "slug": "cancel-pause-or-downgrade-your-subscription",
@@ -2933,11 +2933,11 @@
     "slug": "how-to-control-and-schedule-playlist-items",
     "title": "How to Control and Schedule Playlist Items",
     "url": "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items",
-    "updated_at": "2026-12-04T14:34:18Z",
-    "hash": "ccc0f77d592b151a575ec08e6cc3bfba",
+    "updated_at": "2026-12-30T21:39:55Z",
+    "hash": "28c80acf601700814d966bcd670808fb",
     "file": "articles/how-to-control-and-schedule-playlist-items.md",
-    "openai_uploaded_hash": "ccc0f77d592b151a575ec08e6cc3bfba",
-    "openai_file_id": "file-7i8DVDRDDjQhL9ZwFfHLp1"
+    "openai_uploaded_hash": "28c80acf601700814d966bcd670808fb",
+    "openai_file_id": "file-1bNqCwYBuTRxKaW7BmpsSt"
   },
   "58353855836307": {
     "slug": "how-to-use-trash-to-restore-deleted-content",
@@ -3248,5 +3248,25 @@
     "file": "articles/move-screens-or-devices-from-one-account-to-another.md",
     "openai_uploaded_hash": "9f54b8f1d2cd32a956b0abea7a4a151b",
     "openai_file_id": "file-ExRhfbo6W7Wya8UqMZpFQo"
+  },
+  "59128338772755": {
+    "slug": "content-approval-with-revue",
+    "title": "Content Approval with Revue",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue",
+    "updated_at": "2026-12-30T21:41:27Z",
+    "hash": "22453208a0c44685b37cd07caf71d27c",
+    "file": "articles/content-approval-with-revue.md",
+    "openai_uploaded_hash": "22453208a0c44685b37cd07caf71d27c",
+    "openai_file_id": "file-1sxDB1dTqja4RUrLK3SFei"
+  },
+  "18988049363859": {
+    "slug": "push-contents-to-your-screens",
+    "title": "Push Contents to your Screens",
+    "url": "https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens",
+    "updated_at": "2026-12-30T21:36:42Z",
+    "hash": "577d57343fca797bcfb712b89ac59e53",
+    "file": "articles/push-contents-to-your-screens.md",
+    "openai_uploaded_hash": "577d57343fca797bcfb712b89ac59e53",
+    "openai_file_id": "file-8NDXJ3htRumaVTK1SqryzJ"
   }
 }
